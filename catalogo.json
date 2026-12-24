@@ -99,6 +99,591 @@
       "categoria": "público",
       "ficha": "canais/rede-minas.md",
       "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Aleac",
+      "dona": "Assembleia Legislativa do Acre",
+      "url_oficial": "https://www.al.ac.leg.br/",
+      "tipo_acesso": "site oficial / YouTube oficial",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-aleac.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Assembleia AL",
+      "dona": "Assembleia Legislativa de Alagoas",
+      "url_oficial": "https://www.al.al.leg.br/comunicacao/noticias/tv-assembleia-completa-14-anos",
+      "tipo_acesso": "site oficial / YouTube oficial",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-assembleia-al.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Aleam",
+      "dona": "Assembleia Legislativa do Amazonas",
+      "url_oficial": "https://www.aleam.gov.br/presidente-roberto-cidade-abre-ano-legislativo-com-leitura-da-mensagem-governamental-de-wilson-lima-nesta-terca-feira-3-2/",
+      "tipo_acesso": "TV aberta 6.2 / YouTube oficial",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-aleam.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV ALBA",
+      "dona": "Assembleia Legislativa da Bahia",
+      "url_oficial": "https://www.al.ba.gov.br/midia-center/noticias/60136",
+      "tipo_acesso": "TV aberta 12.2 / site e YouTube oficiais",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-alba.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Câmara Distrital",
+      "dona": "Câmara Legislativa do Distrito Federal",
+      "url_oficial": "https://www.cl.df.gov.br/web/tv-camara-distrital",
+      "tipo_acesso": "TV aberta 9.3 / YouTube oficial",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-camara-distrital.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Assembleia ES",
+      "dona": "Assembleia Legislativa do Espírito Santo",
+      "url_oficial": "https://cartadeservicos.al.es.gov.br/carta-de-servico/servico/9/tv-assembleia",
+      "tipo_acesso": "TV aberta 3.2 / internet oficial gratuita",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-assembleia-es.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Alego",
+      "dona": "Assembleia Legislativa de Goiás",
+      "url_oficial": "https://portal.al.go.leg.br/noticias/164726/reuniao-da-ccj-e-aberta-na-sala-das-comissoes-julio-da-retifica",
+      "tipo_acesso": "TV aberta 3.2 / portal e YouTube oficiais",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-alego.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Assembleia MA",
+      "dona": "Assembleia Legislativa do Maranhão",
+      "url_oficial": "https://www.al.ma.leg.br/sitealema/agencia-assembleia/",
+      "tipo_acesso": "TV aberta 9.2 / YouTube oficial",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-assembleia-ma.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Assembleia MG",
+      "dona": "Assembleia Legislativa de Minas Gerais",
+      "url_oficial": "https://www.almg.gov.br/comunicacao/tv-assembleia/inicial/",
+      "tipo_acesso": "TV aberta / streaming no portal oficial",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-assembleia-mg.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Assembleia MT",
+      "dona": "Assembleia Legislativa de Mato Grosso",
+      "url_oficial": "https://www.al.mt.gov.br/institucional/tv/10/12/2026",
+      "tipo_acesso": "site oficial em tempo real / TV aberta",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-assembleia-mt.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV ALEMS",
+      "dona": "Assembleia Legislativa de Mato Grosso do Sul",
+      "url_oficial": "https://al.ms.gov.br/TvAssembleia",
+      "tipo_acesso": "TV aberta 7.2 / site e YouTube oficiais",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-alems.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Alepa",
+      "dona": "Assembleia Legislativa do Pará",
+      "url_oficial": "https://www.alepa.pa.gov.br/Comunicacao/FRTPA",
+      "tipo_acesso": "TV aberta 8.2 / YouTube oficial",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-alepa.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Assembleia PB",
+      "dona": "Assembleia Legislativa da Paraíba",
+      "url_oficial": "https://www.al.pb.leg.br/64959/adriano-galdino-apresenta-nova-programacao-da-tv-assembleia-durante-sessao-da-alpb.html",
+      "tipo_acesso": "TV aberta 8.2 / YouTube oficial",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-assembleia-pb.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Assembleia PR",
+      "dona": "Assembleia Legislativa do Paraná",
+      "url_oficial": "https://www.assembleia.pr.leg.br/comunicacao/noticias/tv-assembleia-realiza-cobertura-vivo-primeiro-turno-eleicoes",
+      "tipo_acesso": "TV aberta 10.2 / YouTube oficial",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-assembleia-pr.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Alepe",
+      "dona": "Assembleia Legislativa de Pernambuco",
+      "url_oficial": "https://www.alepe.pe.gov.br/plenario/?video=610157",
+      "tipo_acesso": "TV aberta / site e YouTube oficiais",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-alepe.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Alerj",
+      "dona": "Assembleia Legislativa do Rio de Janeiro",
+      "url_oficial": "https://www.alerj.rj.gov.br/Visualizar/Noticia/89543",
+      "tipo_acesso": "TV aberta 10.2 / YouTube oficial",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-alerj.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Assembleia RN",
+      "dona": "Assembleia Legislativa do Rio Grande do Norte",
+      "url_oficial": "https://www.al.rn.leg.br/tvs",
+      "tipo_acesso": "TV aberta 10.3 / YouTube oficial",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-assembleia-rn.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV ALE/RO",
+      "dona": "Assembleia Legislativa de Rondônia",
+      "url_oficial": "https://transparencia.al.ro.leg.br/Diario/Arquivo/4413/",
+      "tipo_acesso": "TV aberta 7.2 / página e YouTube oficiais",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-ale-ro.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Assembleia RR",
+      "dona": "Assembleia Legislativa de Roraima",
+      "url_oficial": "https://al.rr.leg.br/tv-assembleia/",
+      "tipo_acesso": "TV aberta 57.3 / YouTube oficial",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-assembleia-rr.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Alesc",
+      "dona": "Assembleia Legislativa de Santa Catarina",
+      "url_oficial": "https://www.alesc.sc.gov.br/imprensa/noticia/alesc-mobiliza-todos-os-seus-veiculos-para-cobertura-eleitoral-integrada-no-domingo/",
+      "tipo_acesso": "TV aberta 11.3 / YouTube oficial",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-alesc.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Alese",
+      "dona": "Assembleia Legislativa de Sergipe",
+      "url_oficial": "https://al.se.leg.br/tvalese/",
+      "tipo_acesso": "TV aberta 5.2 / HLS oficial público",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-alese.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Alesp",
+      "dona": "Assembleia Legislativa do Estado de São Paulo",
+      "url_oficial": "https://www.al.sp.gov.br/noticia/?id=515194",
+      "tipo_acesso": "TV aberta digital / YouTube oficial",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-alesp.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Aleto",
+      "dona": "Assembleia Legislativa do Tocantins",
+      "url_oficial": "https://al.to.leg.br/noticia/16484/aleto-anuncia-novo-canal-de-transmissao-digital-da-tv-assembleia-em-araguaina-e-regiao",
+      "tipo_acesso": "TV aberta gratuita 24h / YouTube oficial",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-aleto.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Câmara Manaus",
+      "dona": "Câmara Municipal de Manaus",
+      "url_oficial": "https://www.cmm.am.gov.br/tv-camara/",
+      "tipo_acesso": "TV aberta 6.3 / site e YouTube oficiais",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-camara-manaus.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Câmara Salvador",
+      "dona": "Câmara Municipal de Salvador",
+      "url_oficial": "https://www.cms.ba.gov.br/tv-camara",
+      "tipo_acesso": "TV aberta 12.3 / portal e YouTube oficiais",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-camara-salvador.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Câmara Fortaleza",
+      "dona": "Câmara Municipal de Fortaleza",
+      "url_oficial": "https://www.cmfor.ce.gov.br/paginas/tv-fortaleza",
+      "tipo_acesso": "TV aberta 7.2 / YouTube oficial",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-camara-fortaleza.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Câmara Vitória",
+      "dona": "Câmara Municipal de Vitória",
+      "url_oficial": "https://cmv.es.gov.br/pagina/ler/1032/tv-cmara-ao-vivo",
+      "tipo_acesso": "página oficial ao vivo / YouTube oficial",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-camara-vitoria.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Câmara Goiânia",
+      "dona": "Câmara Municipal de Goiânia",
+      "url_oficial": "https://www.goiania.go.leg.br/sala-de-imprensa/agencia-camara-goiania/Agencia-Camara-Goiania_noticias/agregador?b_start:int=1050",
+      "tipo_acesso": "YouTube oficial (sessões ao vivo)",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-camara-goiania.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Câmara São Luís",
+      "dona": "Câmara Municipal de São Luís",
+      "url_oficial": "https://www.cmsaoluis.ma.gov.br/webtv/index/3",
+      "tipo_acesso": "WebTV oficial ao vivo",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-camara-sao-luis.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Câmara Campo Grande",
+      "dona": "Câmara Municipal de Campo Grande",
+      "url_oficial": "https://www.camara.ms.gov.br/imprensa/noticias/Noticias/1/2026/40609",
+      "tipo_acesso": "TV aberta 7.3 / YouTube oficial",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-camara-campo-grande.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Câmara Belo Horizonte",
+      "dona": "Câmara Municipal de Belo Horizonte",
+      "url_oficial": "https://www.cmbh.mg.gov.br/perguntas-frequentes/participa%C3%A7%C3%A3o-popular/qualquer-pessoa-pode-assistir-%C3%A0s-reuni%C3%B5es-e-audi%C3%AAncias",
+      "tipo_acesso": "portal oficial / YouTube oficial ao vivo",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-camara-belo-horizonte.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Câmara Belém",
+      "dona": "Câmara Municipal de Belém",
+      "url_oficial": "https://cmb.pa.gov.br/transmissoes",
+      "tipo_acesso": "transmissões web oficiais / YouTube oficial",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-camara-belem.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Câmara João Pessoa",
+      "dona": "Câmara Municipal de João Pessoa",
+      "url_oficial": "https://joaopessoa.pb.leg.br/tv-camara/",
+      "tipo_acesso": "TV aberta 6.2 / YouTube oficial",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-camara-joao-pessoa.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "Câmara Municipal de Curitiba (ao vivo)",
+      "dona": "Câmara Municipal de Curitiba",
+      "url_oficial": "https://cmc.pr.gov.br/participe/agenda-de-atividades/sessao-ordinaria-2",
+      "tipo_acesso": "site oficial / YouTube oficial ao vivo",
+      "categoria": "legislativo",
+      "ficha": "canais/camara-municipal-de-curitiba-ao-vivo.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "Rede Câmara SP",
+      "dona": "Câmara Municipal de São Paulo",
+      "url_oficial": "https://www.saopaulo.sp.leg.br/blog/camara-sao-paulo-no-youtube-acesse-o-canal-e-acompanhe-os-trabalhos-do-legislativo-paulistano/",
+      "tipo_acesso": "TV aberta 8.3 / portal e YouTube oficiais",
+      "categoria": "legislativo",
+      "ficha": "canais/rede-camara-sp.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Câmara do Recife",
+      "dona": "Câmara Municipal do Recife",
+      "url_oficial": "https://www.recife.pe.leg.br/comunicacao/noticias/folder_summary_view?b_start:int=6480",
+      "tipo_acesso": "site oficial / YouTube oficial ao vivo",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-camara-do-recife.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "Câmara Municipal de Teresina (ao vivo)",
+      "dona": "Câmara Municipal de Teresina",
+      "url_oficial": "https://www.teresina.pi.leg.br/publicacao/perguntas-frequentes",
+      "tipo_acesso": "YouTube oficial ao vivo",
+      "categoria": "legislativo",
+      "ficha": "canais/camara-municipal-de-teresina-ao-vivo.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "Rio TV Câmara",
+      "dona": "Câmara Municipal do Rio de Janeiro",
+      "url_oficial": "https://www.camara.rio/eventsbyday/2026/6/12/184",
+      "tipo_acesso": "TV aberta / site e YouTube oficiais",
+      "categoria": "legislativo",
+      "ficha": "canais/rio-tv-camara.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Câmara Natal",
+      "dona": "Câmara Municipal de Natal",
+      "url_oficial": "https://www.cmnat.rn.gov.br/p/tv-camara",
+      "tipo_acesso": "TV aberta 10.2 / YouTube oficial",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-camara-natal.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "Câmara Municipal de Boa Vista (ao vivo)",
+      "dona": "Câmara Municipal de Boa Vista",
+      "url_oficial": "https://www.boavista.rr.leg.br/transparencia/carta-de-servico",
+      "tipo_acesso": "YouTube oficial ao vivo",
+      "categoria": "legislativo",
+      "ficha": "canais/camara-municipal-de-boa-vista-ao-vivo.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Câmara Porto Alegre",
+      "dona": "Câmara Municipal de Porto Alegre",
+      "url_oficial": "https://www.camarapoa.rs.gov.br/institucional/tvcamara",
+      "tipo_acesso": "TV aberta 11.3 / YouTube oficial",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-camara-porto-alegre.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Câmara Florianópolis",
+      "dona": "Câmara Municipal de Florianópolis",
+      "url_oficial": "https://www.cmf.sc.gov.br/imprensa/noticias/0/122/0/179",
+      "tipo_acesso": "TV aberta / internet e YouTube oficiais",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-camara-florianopolis.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Câmara Aracaju",
+      "dona": "Câmara Municipal de Aracaju",
+      "url_oficial": "https://www.aracaju.se.leg.br/processo-legislativo/pautas-sessoes-ordinarias/2026/fevereiro/pauta-da-8a-sessao-ordinaria-24-02-2026.pdf/at_download/file",
+      "tipo_acesso": "TV Câmara / YouTube oficial ao vivo",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-camara-aracaju.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Câmara de Palmas",
+      "dona": "Câmara Municipal de Palmas",
+      "url_oficial": "http://www.palmas.to.leg.br/",
+      "tipo_acesso": "site oficial (TV Câmara)",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-camara-de-palmas.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TVE Bahia",
+      "dona": "IRDEB / Governo da Bahia",
+      "url_oficial": "https://tve.ba.gov.br",
+      "tipo_acesso": "TV aberta / internet e YouTube oficiais",
+      "categoria": "público",
+      "ficha": "canais/tve-bahia.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TVE RS",
+      "dona": "Secom / Governo do Rio Grande do Sul",
+      "url_oficial": "https://www.tve.com.br/tve-ao-vivo",
+      "tipo_acesso": "TV aberta 7.1 / streaming oficial",
+      "categoria": "público",
+      "ficha": "canais/tve-rs.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Paraná Turismo",
+      "dona": "Secom / Governo do Paraná",
+      "url_oficial": "https://www.comunicacao.pr.gov.br/tv-ao-vivo",
+      "tipo_acesso": "TV aberta 9.1 / página oficial ao vivo",
+      "categoria": "público",
+      "ficha": "canais/tv-parana-turismo.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Brasil Central",
+      "dona": "ABC / Governo de Goiás",
+      "url_oficial": "https://www.tvbrasilcentral.com.br",
+      "tipo_acesso": "TV aberta 13.1 / internet e YouTube oficiais",
+      "categoria": "público",
+      "ficha": "canais/tv-brasil-central.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Encontro das Águas",
+      "dona": "Sistema Encontro das Águas / Governo do Amazonas",
+      "url_oficial": "https://tveradioencontrodasaguas.com.br",
+      "tipo_acesso": "TV aberta 2.1 / site e YouTube oficiais",
+      "categoria": "público",
+      "ficha": "canais/tv-encontro-das-aguas.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Antares",
+      "dona": "Fundação Antares / Governo do Piauí",
+      "url_oficial": "https://fundacaoantares.pi.gov.br/tv-antares/",
+      "tipo_acesso": "TV aberta 2.1 / portal oficial",
+      "categoria": "público",
+      "ficha": "canais/tv-antares.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Educativa MS",
+      "dona": "Fertel / Governo de Mato Grosso do Sul",
+      "url_oficial": "https://educativa.ms/category/ao-vivo/",
+      "tipo_acesso": "TV aberta 4.1 / streaming oficial",
+      "categoria": "público",
+      "ficha": "canais/tv-educativa-ms.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TVE Espírito Santo",
+      "dona": "RTV-ES / Governo do Espírito Santo",
+      "url_oficial": "https://rtv.es.gov.br/",
+      "tipo_acesso": "TV aberta 2.1 / YouTube oficial",
+      "categoria": "público",
+      "ficha": "canais/tve-espirito-santo.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Pernambuco",
+      "dona": "EPC / Governo de Pernambuco",
+      "url_oficial": "https://www.epc.pe.gov.br/",
+      "tipo_acesso": "TV aberta / portal oficial com transmissões",
+      "categoria": "público",
+      "ficha": "canais/tv-pernambuco.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Cultura do Pará",
+      "dona": "Funtelpa / Governo do Pará",
+      "url_oficial": "https://portalcultura.com.br",
+      "tipo_acesso": "TV aberta 2.1 / players oficiais ao vivo",
+      "categoria": "cultura",
+      "ficha": "canais/tv-cultura-do-para.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Ceará",
+      "dona": "Funtelc / Governo do Ceará",
+      "url_oficial": "https://www.tvceara.ce.gov.br",
+      "tipo_acesso": "TV aberta 5.1 gratuita / YouTube oficial",
+      "categoria": "público",
+      "ficha": "canais/tv-ceara.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Aperipê",
+      "dona": "Funsecom / Governo de Sergipe",
+      "url_oficial": "https://www.aperipe.com.br/ao-vivo/tv",
+      "tipo_acesso": "TV aberta 6.1 / site oficial ao vivo",
+      "categoria": "público",
+      "ficha": "canais/tv-aperipe.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "Canal Educação",
+      "dona": "MEC / EBC",
+      "url_oficial": "https://www.youtube.com/@canal_educacao",
+      "tipo_acesso": "multiprogramação TV Brasil / YouTube oficial",
+      "categoria": "educação",
+      "ficha": "canais/canal-educacao.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "Canal Libras",
+      "dona": "MEC / EBC",
+      "url_oficial": "https://www.gov.br/mec/pt-br/canal-libras/canal-libras",
+      "tipo_acesso": "internet oficial 24h",
+      "categoria": "educação",
+      "ficha": "canais/canal-libras.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "SescTV",
+      "dona": "Sesc São Paulo",
+      "url_oficial": "https://sesc.tv",
+      "tipo_acesso": "online gratuito sem cadastro",
+      "categoria": "cultura",
+      "ficha": "canais/sesctv.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TVU RN",
+      "dona": "Universidade Federal do Rio Grande do Norte",
+      "url_oficial": "https://tvu.ufrn.br/",
+      "tipo_acesso": "TV aberta 5.1 / TVU ao vivo no site oficial",
+      "categoria": "educação",
+      "ficha": "canais/tvu-rn.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "UnBTV",
+      "dona": "Universidade de Brasília",
+      "url_oficial": "https://unbtv.unb.br/quem-somos/",
+      "tipo_acesso": "site oficial / YouTube oficial",
+      "categoria": "educação",
+      "ficha": "canais/unbtv.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "Univesp TV",
+      "dona": "Univesp / Fundação Padre Anchieta",
+      "url_oficial": "https://univesptv.com.br/",
+      "tipo_acesso": "TV aberta 2.2 SP / site e YouTube oficiais",
+      "categoria": "educação",
+      "ficha": "canais/univesp-tv.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "Rádio da Universidade UFRGS",
+      "dona": "Universidade Federal do Rio Grande do Sul",
+      "url_oficial": "https://www.ufrgs.br/radio/ao-vivo/",
+      "tipo_acesso": "player web oficial 24/7",
+      "categoria": "rádio",
+      "ficha": "canais/radio-da-universidade-ufrgs.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "Rádio UFMG Educativa",
+      "dona": "Universidade Federal de Minas Gerais / EBC",
+      "url_oficial": "https://www.ufmg.br/comunicacao/radio-ufmg-educativa/programacao/",
+      "tipo_acesso": "FM 104,5 / transmissão oficial pelo site",
+      "categoria": "rádio",
+      "ficha": "canais/radio-ufmg-educativa.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "Rádio Justiça",
+      "dona": "Supremo Tribunal Federal",
+      "url_oficial": "https://portal.stf.jus.br/comunicacao",
+      "tipo_acesso": "FM 104,7 DF / ao vivo no portal oficial",
+      "categoria": "rádio",
+      "ficha": "canais/radio-justica.md",
+      "conferido_em": "2026-12-24"
     }
   ]
 }

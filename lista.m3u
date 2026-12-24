@@ -2,7 +2,7 @@
 # TV Aberta Legal — só canais gratuitos oficiais. Vários abrem a página oficial (nem todo player toca página/YouTube direto).
 #EXTINF:-1 tvg-id="tv-brasil" group-title="público",TV Brasil
 https://tvbrasil.ebc.com.br/webtv
-#EXTINF:-1 tvg-id="canal-gov" group-title="público",CanalGov
+#EXTINF:-1 tvg-id="canalgov" group-title="público",CanalGov
 https://www.youtube.com/@canalgov
 #EXTINF:-1 tvg-id="tv-camara" group-title="legislativo",TV Câmara
 https://www.camara.leg.br/tv
@@ -16,9 +16,139 @@ https://radios.ebc.com.br/aovivo
 https://culturaplay.tvcultura.com.br/
 #EXTINF:-1 tvg-id="canal-saude" group-title="saúde",Canal Saúde
 https://www.canalsaude.fiocruz.br/channels/50
-#EXTINF:-1 tvg-id="tv-alepi" group-title="legislativo",TV Assembleia do Piauí
+#EXTINF:-1 tvg-id="tv-assembleia-do-piaui" group-title="legislativo",TV Assembleia do Piauí
 https://al.pi.leg.br/tv
 #EXTINF:-1 tvg-id="alece-tv" group-title="legislativo",Alece TV
 https://aleceplay.al.ce.gov.br
 #EXTINF:-1 tvg-id="rede-minas" group-title="público",Rede Minas
 https://redeminas.tv/aovivo
+#EXTINF:-1 tvg-id="tv-aleac" group-title="legislativo",TV Aleac
+https://www.al.ac.leg.br/
+#EXTINF:-1 tvg-id="tv-assembleia-al" group-title="legislativo",TV Assembleia AL
+https://www.al.al.leg.br/comunicacao/noticias/tv-assembleia-completa-14-anos
+#EXTINF:-1 tvg-id="tv-aleam" group-title="legislativo",TV Aleam
+https://www.aleam.gov.br/presidente-roberto-cidade-abre-ano-legislativo-com-leitura-da-mensagem-governamental-de-wilson-lima-nesta-terca-feira-3-2/
+#EXTINF:-1 tvg-id="tv-alba" group-title="legislativo",TV ALBA
+https://www.al.ba.gov.br/midia-center/noticias/60136
+#EXTINF:-1 tvg-id="tv-camara-distrital" group-title="legislativo",TV Câmara Distrital
+https://www.cl.df.gov.br/web/tv-camara-distrital
+#EXTINF:-1 tvg-id="tv-assembleia-es" group-title="legislativo",TV Assembleia ES
+https://cartadeservicos.al.es.gov.br/carta-de-servico/servico/9/tv-assembleia
+#EXTINF:-1 tvg-id="tv-alego" group-title="legislativo",TV Alego
+https://portal.al.go.leg.br/noticias/164726/reuniao-da-ccj-e-aberta-na-sala-das-comissoes-julio-da-retifica
+#EXTINF:-1 tvg-id="tv-assembleia-ma" group-title="legislativo",TV Assembleia MA
+https://www.al.ma.leg.br/sitealema/agencia-assembleia/
+#EXTINF:-1 tvg-id="tv-assembleia-mg" group-title="legislativo",TV Assembleia MG
+https://www.almg.gov.br/comunicacao/tv-assembleia/inicial/
+#EXTINF:-1 tvg-id="tv-assembleia-mt" group-title="legislativo",TV Assembleia MT
+https://www.al.mt.gov.br/institucional/tv/10/12/2026
+#EXTINF:-1 tvg-id="tv-alems" group-title="legislativo",TV ALEMS
+https://al.ms.gov.br/TvAssembleia
+#EXTINF:-1 tvg-id="tv-alepa" group-title="legislativo",TV Alepa
+https://www.alepa.pa.gov.br/Comunicacao/FRTPA
+#EXTINF:-1 tvg-id="tv-assembleia-pb" group-title="legislativo",TV Assembleia PB
+https://www.al.pb.leg.br/64959/adriano-galdino-apresenta-nova-programacao-da-tv-assembleia-durante-sessao-da-alpb.html
+#EXTINF:-1 tvg-id="tv-assembleia-pr" group-title="legislativo",TV Assembleia PR
+https://www.assembleia.pr.leg.br/comunicacao/noticias/tv-assembleia-realiza-cobertura-vivo-primeiro-turno-eleicoes
+#EXTINF:-1 tvg-id="tv-alepe" group-title="legislativo",TV Alepe
+https://www.alepe.pe.gov.br/plenario/?video=610157
+#EXTINF:-1 tvg-id="tv-alerj" group-title="legislativo",TV Alerj
+https://www.alerj.rj.gov.br/Visualizar/Noticia/89543
+#EXTINF:-1 tvg-id="tv-assembleia-rn" group-title="legislativo",TV Assembleia RN
+https://www.al.rn.leg.br/tvs
+#EXTINF:-1 tvg-id="tv-ale-ro" group-title="legislativo",TV ALE/RO
+https://transparencia.al.ro.leg.br/Diario/Arquivo/4413/
+#EXTINF:-1 tvg-id="tv-assembleia-rr" group-title="legislativo",TV Assembleia RR
+https://al.rr.leg.br/tv-assembleia/
+#EXTINF:-1 tvg-id="tv-alesc" group-title="legislativo",TV Alesc
+https://www.alesc.sc.gov.br/imprensa/noticia/alesc-mobiliza-todos-os-seus-veiculos-para-cobertura-eleitoral-integrada-no-domingo/
+#EXTINF:-1 tvg-id="tv-alese" group-title="legislativo",TV Alese
+https://al.se.leg.br/tvalese/
+#EXTINF:-1 tvg-id="tv-alesp" group-title="legislativo",TV Alesp
+https://www.al.sp.gov.br/noticia/?id=515194
+#EXTINF:-1 tvg-id="tv-aleto" group-title="legislativo",TV Aleto
+https://al.to.leg.br/noticia/16484/aleto-anuncia-novo-canal-de-transmissao-digital-da-tv-assembleia-em-araguaina-e-regiao
+#EXTINF:-1 tvg-id="tv-camara-manaus" group-title="legislativo",TV Câmara Manaus
+https://www.cmm.am.gov.br/tv-camara/
+#EXTINF:-1 tvg-id="tv-camara-salvador" group-title="legislativo",TV Câmara Salvador
+https://www.cms.ba.gov.br/tv-camara
+#EXTINF:-1 tvg-id="tv-camara-fortaleza" group-title="legislativo",TV Câmara Fortaleza
+https://www.cmfor.ce.gov.br/paginas/tv-fortaleza
+#EXTINF:-1 tvg-id="tv-camara-vitoria" group-title="legislativo",TV Câmara Vitória
+https://cmv.es.gov.br/pagina/ler/1032/tv-cmara-ao-vivo
+#EXTINF:-1 tvg-id="tv-camara-goiania" group-title="legislativo",TV Câmara Goiânia
+https://www.goiania.go.leg.br/sala-de-imprensa/agencia-camara-goiania/Agencia-Camara-Goiania_noticias/agregador?b_start:int=1050
+#EXTINF:-1 tvg-id="tv-camara-sao-luis" group-title="legislativo",TV Câmara São Luís
+https://www.cmsaoluis.ma.gov.br/webtv/index/3
+#EXTINF:-1 tvg-id="tv-camara-campo-grande" group-title="legislativo",TV Câmara Campo Grande
+https://www.camara.ms.gov.br/imprensa/noticias/Noticias/1/2026/40609
+#EXTINF:-1 tvg-id="tv-camara-belo-horizonte" group-title="legislativo",TV Câmara Belo Horizonte
+https://www.cmbh.mg.gov.br/perguntas-frequentes/participa%C3%A7%C3%A3o-popular/qualquer-pessoa-pode-assistir-%C3%A0s-reuni%C3%B5es-e-audi%C3%AAncias
+#EXTINF:-1 tvg-id="tv-camara-belem" group-title="legislativo",TV Câmara Belém
+https://cmb.pa.gov.br/transmissoes
+#EXTINF:-1 tvg-id="tv-camara-joao-pessoa" group-title="legislativo",TV Câmara João Pessoa
+https://joaopessoa.pb.leg.br/tv-camara/
+#EXTINF:-1 tvg-id="camara-municipal-de-curitiba-ao-vivo" group-title="legislativo",Câmara Municipal de Curitiba (ao vivo)
+https://cmc.pr.gov.br/participe/agenda-de-atividades/sessao-ordinaria-2
+#EXTINF:-1 tvg-id="rede-camara-sp" group-title="legislativo",Rede Câmara SP
+https://www.saopaulo.sp.leg.br/blog/camara-sao-paulo-no-youtube-acesse-o-canal-e-acompanhe-os-trabalhos-do-legislativo-paulistano/
+#EXTINF:-1 tvg-id="tv-camara-do-recife" group-title="legislativo",TV Câmara do Recife
+https://www.recife.pe.leg.br/comunicacao/noticias/folder_summary_view?b_start:int=6480
+#EXTINF:-1 tvg-id="camara-municipal-de-teresina-ao-vivo" group-title="legislativo",Câmara Municipal de Teresina (ao vivo)
+https://www.teresina.pi.leg.br/publicacao/perguntas-frequentes
+#EXTINF:-1 tvg-id="rio-tv-camara" group-title="legislativo",Rio TV Câmara
+https://www.camara.rio/eventsbyday/2026/6/12/184
+#EXTINF:-1 tvg-id="tv-camara-natal" group-title="legislativo",TV Câmara Natal
+https://www.cmnat.rn.gov.br/p/tv-camara
+#EXTINF:-1 tvg-id="camara-municipal-de-boa-vista-ao-vivo" group-title="legislativo",Câmara Municipal de Boa Vista (ao vivo)
+https://www.boavista.rr.leg.br/transparencia/carta-de-servico
+#EXTINF:-1 tvg-id="tv-camara-porto-alegre" group-title="legislativo",TV Câmara Porto Alegre
+https://www.camarapoa.rs.gov.br/institucional/tvcamara
+#EXTINF:-1 tvg-id="tv-camara-florianopolis" group-title="legislativo",TV Câmara Florianópolis
+https://www.cmf.sc.gov.br/imprensa/noticias/0/122/0/179
+#EXTINF:-1 tvg-id="tv-camara-aracaju" group-title="legislativo",TV Câmara Aracaju
+https://www.aracaju.se.leg.br/processo-legislativo/pautas-sessoes-ordinarias/2026/fevereiro/pauta-da-8a-sessao-ordinaria-24-02-2026.pdf/at_download/file
+#EXTINF:-1 tvg-id="tv-camara-de-palmas" group-title="legislativo",TV Câmara de Palmas
+http://www.palmas.to.leg.br/
+#EXTINF:-1 tvg-id="tve-bahia" group-title="público",TVE Bahia
+https://tve.ba.gov.br
+#EXTINF:-1 tvg-id="tve-rs" group-title="público",TVE RS
+https://www.tve.com.br/tve-ao-vivo
+#EXTINF:-1 tvg-id="tv-parana-turismo" group-title="público",TV Paraná Turismo
+https://www.comunicacao.pr.gov.br/tv-ao-vivo
+#EXTINF:-1 tvg-id="tv-brasil-central" group-title="público",TV Brasil Central
+https://www.tvbrasilcentral.com.br
+#EXTINF:-1 tvg-id="tv-encontro-das-aguas" group-title="público",TV Encontro das Águas
+https://tveradioencontrodasaguas.com.br
+#EXTINF:-1 tvg-id="tv-antares" group-title="público",TV Antares
+https://fundacaoantares.pi.gov.br/tv-antares/
+#EXTINF:-1 tvg-id="tv-educativa-ms" group-title="público",TV Educativa MS
+https://educativa.ms/category/ao-vivo/
+#EXTINF:-1 tvg-id="tve-espirito-santo" group-title="público",TVE Espírito Santo
+https://rtv.es.gov.br/
+#EXTINF:-1 tvg-id="tv-pernambuco" group-title="público",TV Pernambuco
+https://www.epc.pe.gov.br/
+#EXTINF:-1 tvg-id="tv-cultura-do-para" group-title="cultura",TV Cultura do Pará
+https://portalcultura.com.br
+#EXTINF:-1 tvg-id="tv-ceara" group-title="público",TV Ceará
+https://www.tvceara.ce.gov.br
+#EXTINF:-1 tvg-id="tv-aperipe" group-title="público",TV Aperipê
+https://www.aperipe.com.br/ao-vivo/tv
+#EXTINF:-1 tvg-id="canal-educacao" group-title="educação",Canal Educação
+https://www.youtube.com/@canal_educacao
+#EXTINF:-1 tvg-id="canal-libras" group-title="educação",Canal Libras
+https://www.gov.br/mec/pt-br/canal-libras/canal-libras
+#EXTINF:-1 tvg-id="sesctv" group-title="cultura",SescTV
+https://sesc.tv
+#EXTINF:-1 tvg-id="tvu-rn" group-title="educação",TVU RN
+https://tvu.ufrn.br/
+#EXTINF:-1 tvg-id="unbtv" group-title="educação",UnBTV
+https://unbtv.unb.br/quem-somos/
+#EXTINF:-1 tvg-id="univesp-tv" group-title="educação",Univesp TV
+https://univesptv.com.br/
+#EXTINF:-1 tvg-id="radio-da-universidade-ufrgs" group-title="rádio",Rádio da Universidade UFRGS
+https://www.ufrgs.br/radio/ao-vivo/
+#EXTINF:-1 tvg-id="radio-ufmg-educativa" group-title="rádio",Rádio UFMG Educativa
+https://www.ufmg.br/comunicacao/radio-ufmg-educativa/programacao/
+#EXTINF:-1 tvg-id="radio-justica" group-title="rádio",Rádio Justiça
+https://portal.stf.jus.br/comunicacao

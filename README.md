@@ -10,7 +10,7 @@ Catálogo curado de canais brasileiros **gratuitos e oficiais** — TV pública,
 
 *Capa do projeto: canais brasileiros gratuitos e oficiais, com prova da fonte.*
 
-![Player web com os 11 canais confirmados](assets/player-web.png)
+![Player web com os 76 canais confirmados](assets/player-web.png)
 
 *Player web: escolha um canal e abra a transmissão oficial do dono do canal.*
 
