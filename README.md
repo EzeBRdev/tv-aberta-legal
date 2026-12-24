@@ -1,6 +1,22 @@
+![TV Aberta Legal](assets/banner.svg)
+
 # TV Aberta Legal
 
 Catálogo curado de canais brasileiros **gratuitos e oficiais** — TV pública, Legislativo, Judiciário, educação e rádios públicas — cada canal com **prova da fonte oficial**. Inclui um player web simples que aponta para as transmissões oficiais.
+
+## O projeto em imagens
+
+![Capa do TV Aberta Legal](assets/capa.png)
+
+*Capa do projeto: canais brasileiros gratuitos e oficiais, com prova da fonte.*
+
+![Player web com os 11 canais confirmados](assets/player-web.png)
+
+*Player web: escolha um canal e abra a transmissão oficial do dono do canal.*
+
+![Catálogo de canais confirmados](assets/catalogo-canais.png)
+
+*Catálogo confirmado: cada canal tem ficha de prova em [`canais/`](canais/).*
 
 ## O que é
 
