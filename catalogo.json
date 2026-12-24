@@ -684,6 +684,60 @@
       "categoria": "rádio",
       "ficha": "canais/radio-justica.md",
       "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV UFG",
+      "dona": "Fundação RTVE / Universidade Federal de Goiás (UFG)",
+      "url_oficial": "https://jornal.ufg.br/",
+      "tipo_acesso": "página oficial da UFG (emissora educativa, canal 15.1 aberto)",
+      "categoria": "educação",
+      "ficha": "canais/tv-ufg.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Viçosa",
+      "dona": "FRATEVI / Universidade Federal de Viçosa (UFV)",
+      "url_oficial": "https://fratevi.org.br/noticias/tv-vicosa-inaugura-sinal-digital-no-dia-14-de-julho-durante-o-jornal-da-rede-minas-129",
+      "tipo_acesso": "página oficial (sinal aberto 13.1 + site/app gratuitos)",
+      "categoria": "educação",
+      "ficha": "canais/tv-vicosa.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "Rádio UFG 88,5 FM",
+      "dona": "Universidade Federal de Goiás (UFG)",
+      "url_oficial": "https://radio.ufg.br/p/aovivo?atr=pt-BR&locale=pt-BR",
+      "tipo_acesso": "página oficial ao vivo / streaming oficial",
+      "categoria": "rádio",
+      "ficha": "canais/radio-ufg.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Comunitária de Brasília",
+      "dona": "Associação das Entidades Usuárias de Canal Comunitário no DF",
+      "url_oficial": "https://tvcomunitariadf.com/2026/08/10/camara-dos-deputados-reconhece-29-anos-de-resistencia-da-tv-comunitaria-de-brasilia/",
+      "tipo_acesso": "página oficial (canal comunitário, streaming próprio)",
+      "categoria": "comunitário",
+      "ficha": "canais/tv-comunitaria-de-brasilia.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "COM Brasil TV",
+      "dona": "Associação Brasileira de Canais Comunitários",
+      "url_oficial": "https://combrasiltv.com.br/",
+      "tipo_acesso": "site oficial ao vivo (canal comunitário nacional)",
+      "categoria": "comunitário",
+      "ficha": "canais/com-brasil-tv.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "ISTV",
+      "dona": "Grupo ISTV (emissora educativa, Guarujá/SP)",
+      "url_oficial": "https://istv.com.br/home",
+      "tipo_acesso": "site oficial com botão Ao Vivo (TV aberta)",
+      "categoria": "educação",
+      "ficha": "canais/istv.md",
+      "conferido_em": "2026-12-24"
     }
   ]
 }

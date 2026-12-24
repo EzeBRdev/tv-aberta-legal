@@ -43,7 +43,7 @@
   <text x="364" y="192" font-family="Segoe UI, system-ui, sans-serif" font-size="27" fill="#93a3b4">Canais brasileiros gratuitos e oficiais, com prova da fonte.</text>
   <g font-family="Segoe UI, system-ui, sans-serif" font-size="22" font-weight="600">
     <rect x="364" y="222" width="330" height="48" rx="24" fill="#143c28" stroke="#2ecc71" stroke-width="2"/>
-    <text x="392" y="254" fill="#b4f0c8">✓ 76 canais confirmados</text>
+    <text x="392" y="254" fill="#b4f0c8">✓ 82 canais confirmados</text>
   </g>
   <rect x="0" y="306" width="420" height="6" fill="url(#wave)">
     <animate attributeName="x" values="-420;1280" dur="5s" repeatCount="indefinite"/>

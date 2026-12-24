@@ -22,7 +22,6 @@ Estes canais **não** estão na lista principal. Falta prova completa na fonte o
 | TV UFSC | UFSC | Player online da grade (canal aberto retomado em dez/2026) |
 | Rádio UFSC | UFSC/EBC | Stream oficial e grade local (hoje retransmite a Rádio Nacional) |
 | TV Unesp | Unesp | Confirmar player linear no site oficial |
-| TV UFG | UFG/Fundação RTVE | Confirmar player ao vivo atual |
 | TVU UFMT | UFMT | Página oficial com player |
 | Rádio USP | USP | Confirmar player na página oficial |
 | Rádio UnB | UnB/EBC | Emissora FM ainda futura |
@@ -42,3 +41,11 @@ Estes canais **não** estão na lista principal. Falta prova completa na fonte o
 - **Sem grade linear online (só YouTube/VOD ou sessões):** UFRGS TV, TV UFMG, UFPR TV, TV USP, TV Unicamp, TV UFMS, TV TCE-SP, TV TCE-PB, TV MP, TV TRE, Rádio Plenário TCE-RN, MAST, Museu Nacional/UFRJ, Canal Ciência.
 - **Comerciais/extintas apesar do nome:** TV Cultura SC (extinta), TV Cultura Rondônia, TV Maranhão, RedeTV! Tocantins, TV Amapá.
 - Qualquer canal pago oferecido "grátis", lista com credencial de terceiro e stream extraído de serviço FAST/DRM: rejeitados pela regra do projeto, sem exceção.
+
+## Pesquisa no GitHub (24/12/2026)
+
+Listas de terceiro foram usadas só como índice de nomes. Novos confirmados nesta rodada: TV UFG, TV Viçosa, Rádio UFG 88,5 FM, TV Comunitária de Brasília, COM Brasil TV e ISTV (total 82).
+
+- **Unisul TV / UNITV SC:** emissora universitária aberta, mas a página oficial atual de transmissão online não foi confirmada — a confirmar.
+- **Record News:** ao vivo oficial exige cadastro gratuito no RecordPlus — fora do critério (mesmo caso do Canal Futura).
+- **AgroBrasil TV:** comercial com simulcast oficial; fora do escopo público/educativo/comunitário deste catálogo.

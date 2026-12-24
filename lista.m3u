@@ -152,3 +152,15 @@ https://www.ufrgs.br/radio/ao-vivo/
 https://www.ufmg.br/comunicacao/radio-ufmg-educativa/programacao/
 #EXTINF:-1 tvg-id="radio-justica" group-title="rádio",Rádio Justiça
 https://portal.stf.jus.br/comunicacao
+#EXTINF:-1 tvg-id="tv-ufg" group-title="educação",TV UFG
+https://jornal.ufg.br/
+#EXTINF:-1 tvg-id="tv-vicosa" group-title="educação",TV Viçosa
+https://fratevi.org.br/noticias/tv-vicosa-inaugura-sinal-digital-no-dia-14-de-julho-durante-o-jornal-da-rede-minas-129
+#EXTINF:-1 tvg-id="radio-ufg" group-title="rádio",Rádio UFG 88,5 FM
+https://radio.ufg.br/p/aovivo?atr=pt-BR&locale=pt-BR
+#EXTINF:-1 tvg-id="tv-comunitaria-de-brasilia" group-title="comunitário",TV Comunitária de Brasília
+https://tvcomunitariadf.com/2026/08/10/camara-dos-deputados-reconhece-29-anos-de-resistencia-da-tv-comunitaria-de-brasilia/
+#EXTINF:-1 tvg-id="com-brasil-tv" group-title="comunitário",COM Brasil TV
+https://combrasiltv.com.br/
+#EXTINF:-1 tvg-id="istv" group-title="educação",ISTV
+https://istv.com.br/home
