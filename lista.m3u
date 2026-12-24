@@ -1,0 +1,14 @@
+#EXTM3U
+# TV Aberta Legal — só canais gratuitos oficiais. Vários abrem a página oficial (nem todo player toca página/YouTube direto).
+#EXTINF:-1 tvg-id="tv-brasil" group-title="público",TV Brasil
+https://tvbrasil.ebc.com.br/webtv
+#EXTINF:-1 tvg-id="canal-gov" group-title="público",CanalGov
+https://www.youtube.com/@canalgov
+#EXTINF:-1 tvg-id="tv-camara" group-title="legislativo",TV Câmara
+https://www.camara.leg.br/tv
+#EXTINF:-1 tvg-id="tv-senado" group-title="legislativo",TV Senado
+https://www.senado.leg.br/tv
+#EXTINF:-1 tvg-id="tv-justica" group-title="judiciário",TV Justiça
+https://tvjustica.jus.br
+#EXTINF:-1 tvg-id="radio-nacional" group-title="rádio",Rádio Nacional
+https://radios.ebc.com.br/aovivo

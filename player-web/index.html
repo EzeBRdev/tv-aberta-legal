@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TV Aberta Legal — canais públicos oficiais</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #101418; color: #e8eef4; margin: 0; padding: 24px; }
+  h1 { font-size: 1.5rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+  a.card { background: #1a2129; color: inherit; text-decoration: none; padding: 16px; border-radius: 12px; border: 1px solid #2a3441; }
+  a.card:hover { border-color: #4da3ff; }
+  .cat { color: #8fb8dd; font-size: .8rem; text-transform: uppercase; }
+  footer { color: #93a3b4; font-size: .85rem; margin-top: 24px; }
+</style>
+</head>
+<body>
+<h1>TV Aberta Legal</h1>
+<p>Canais brasileiros gratuitos e oficiais. Ao clicar, você abre a transmissão oficial do dono do canal.</p>
+<div class="grid" id="canais">Carregando…</div>
+<footer>Projeto sem afiliação com as emissoras. Nenhum sinal é hospedado aqui.</footer>
+<script>
+fetch('../catalogo.json').then(r => r.json()).then(d => {
+  document.getElementById('canais').innerHTML = d.canais.map(c =>
+    `<a class="card" href="${c.url_oficial}" target="_blank" rel="noopener">
+       <div class="cat">${c.categoria}</div><strong>${c.nome}</strong><br>
+       <small>${c.dona} · ${c.tipo_acesso}</small></a>`).join('');
+}).catch(() => { document.getElementById('canais').textContent = 'Não foi possível carregar o catálogo.'; });
+</script>
+</body>
+</html>

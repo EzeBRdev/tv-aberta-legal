@@ -1,0 +1,59 @@
+{
+  "gerado_em": "2026-12-24",
+  "canais": [
+    {
+      "nome": "TV Brasil",
+      "dona": "Empresa Brasil de Comunicação (EBC)",
+      "url_oficial": "https://tvbrasil.ebc.com.br/webtv",
+      "tipo_acesso": "página oficial (WebTV)",
+      "categoria": "público",
+      "ficha": "canais/tv-brasil.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "CanalGov",
+      "dona": "Secom / EBC",
+      "url_oficial": "https://www.youtube.com/@canalgov",
+      "tipo_acesso": "YouTube oficial",
+      "categoria": "público",
+      "ficha": "canais/canal-gov.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Câmara",
+      "dona": "Câmara dos Deputados",
+      "url_oficial": "https://www.camara.leg.br/tv",
+      "tipo_acesso": "página oficial / YouTube oficial / app Câmara ao Vivo",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-camara.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Senado",
+      "dona": "Senado Federal",
+      "url_oficial": "https://www.senado.leg.br/tv",
+      "tipo_acesso": "página oficial / YouTube oficial",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-senado.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Justiça",
+      "dona": "Supremo Tribunal Federal (STF)",
+      "url_oficial": "https://tvjustica.jus.br",
+      "tipo_acesso": "página oficial / YouTube oficial",
+      "categoria": "judiciário",
+      "ficha": "canais/tv-justica.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "Rádio Nacional",
+      "dona": "Empresa Brasil de Comunicação (EBC)",
+      "url_oficial": "https://radios.ebc.com.br/aovivo",
+      "tipo_acesso": "streaming oficial",
+      "categoria": "rádio",
+      "ficha": "canais/radio-nacional.md",
+      "conferido_em": "2026-12-24"
+    }
+  ]
+}
