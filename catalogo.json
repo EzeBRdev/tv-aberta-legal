@@ -54,6 +54,51 @@
       "categoria": "rádio",
       "ficha": "canais/radio-nacional.md",
       "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Cultura",
+      "dona": "Fundação Padre Anchieta",
+      "url_oficial": "https://culturaplay.tvcultura.com.br/",
+      "tipo_acesso": "player web/app oficial gratuito (Cultura Play)",
+      "categoria": "cultura",
+      "ficha": "canais/tv-cultura.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "Canal Saúde",
+      "dona": "Fiocruz / SUS",
+      "url_oficial": "https://www.canalsaude.fiocruz.br/channels/50",
+      "tipo_acesso": "página oficial AO VIVO",
+      "categoria": "saúde",
+      "ficha": "canais/canal-saude.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "TV Assembleia do Piauí",
+      "dona": "Assembleia Legislativa do Piauí",
+      "url_oficial": "https://al.pi.leg.br/tv",
+      "tipo_acesso": "site oficial",
+      "categoria": "legislativo",
+      "ficha": "canais/tv-alepi.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "Alece TV",
+      "dona": "Assembleia Legislativa do Ceará",
+      "url_oficial": "https://aleceplay.al.ce.gov.br",
+      "tipo_acesso": "plataforma oficial Alece Play",
+      "categoria": "legislativo",
+      "ficha": "canais/alece-tv.md",
+      "conferido_em": "2026-12-24"
+    },
+    {
+      "nome": "Rede Minas",
+      "dona": "Empresa Mineira de Comunicação",
+      "url_oficial": "https://redeminas.tv/aovivo",
+      "tipo_acesso": "página oficial Ao Vivo",
+      "categoria": "público",
+      "ficha": "canais/rede-minas.md",
+      "conferido_em": "2026-12-24"
     }
   ]
 }

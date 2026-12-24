@@ -12,3 +12,13 @@ https://www.senado.leg.br/tv
 https://tvjustica.jus.br
 #EXTINF:-1 tvg-id="radio-nacional" group-title="rádio",Rádio Nacional
 https://radios.ebc.com.br/aovivo
+#EXTINF:-1 tvg-id="tv-cultura" group-title="cultura",TV Cultura
+https://culturaplay.tvcultura.com.br/
+#EXTINF:-1 tvg-id="canal-saude" group-title="saúde",Canal Saúde
+https://www.canalsaude.fiocruz.br/channels/50
+#EXTINF:-1 tvg-id="tv-alepi" group-title="legislativo",TV Assembleia do Piauí
+https://al.pi.leg.br/tv
+#EXTINF:-1 tvg-id="alece-tv" group-title="legislativo",Alece TV
+https://aleceplay.al.ce.gov.br
+#EXTINF:-1 tvg-id="rede-minas" group-title="público",Rede Minas
+https://redeminas.tv/aovivo
